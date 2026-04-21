@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46417187701",
+    "project_id": "smart-task-manager-d8bbc",
+    "storage_bucket": "smart-task-manager-d8bbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46417187701:android:bb8c5da0682d606f3cb93c",
+        "android_client_info": {
+          "package_name": "com.example.doan_mobile_ck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrOCsh7RgMICuRuqZ6rgAcGDqh4POa6xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
